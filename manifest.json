@@ -1,7 +1,7 @@
 {
   "name": "Daily Quest",
   "short_name": "Daily Quest",
-  "description": "Daily Quest",
+  "description": "Daily Quest v4.6",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

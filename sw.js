@@ -1,5 +1,5 @@
-// Daily Quest production cache refresh — 2026-11-16
-const CACHE = 'daily-quest-v4-5-production-20261116';
+// Daily Quest production cache refresh — 2026-12-06
+const CACHE = 'daily-quest-v4-6-production-20261206';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', event => {
